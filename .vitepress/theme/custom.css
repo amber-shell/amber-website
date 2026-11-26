@@ -1,0 +1,30 @@
+/*
+  AmberShell brand colors. In the light theme pure #FFAE00 does not pass the contrast check for link text -
+  so links and text accents are darker (like --amber-text in the app), while button backgrounds use the brand amber.
+*/
+:root {
+    --vp-c-brand-1: #8F5600;
+    --vp-c-brand-2: #A86600;
+    --vp-c-brand-3: #FFAE00;
+    --vp-c-brand-soft: rgba(255, 174, 0, 0.16);
+    --vp-button-brand-bg: #FFAE00;
+    --vp-button-brand-hover-bg: #FFBF33;
+    --vp-button-brand-active-bg: #F5A000;
+    --vp-button-brand-text: #1A1200;
+    --vp-button-brand-hover-text: #1A1200;
+    --vp-button-brand-active-text: #1A1200;
+    --vp-home-hero-name-color: transparent;
+    --vp-home-hero-name-background: linear-gradient(120deg, #F5A000 20%, #FFBF33);
+}
+
+.dark {
+    --vp-c-bg: #0A0A0B;
+    --vp-c-bg-alt: #111113;
+    --vp-c-bg-soft: #141416;
+    --vp-c-brand-1: #FFB82E;
+    --vp-c-brand-2: #FFAE00;
+    --vp-c-brand-3: #FFAE00;
+    --vp-c-brand-soft: rgba(255, 174, 0, 0.14);
+}
+
+.VPHero .image-src { max-width: 220px; }

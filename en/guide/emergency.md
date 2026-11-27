@@ -13,7 +13,7 @@ Picture a safe-deposit box with a built-in timer. Until the timer goes off, only
 ## What to do
 
 1. **Find the deal safe address.** It is in the deal card: the "Terms" tab → "Emergency exit". Save it in advance - for example, copy it to Telegram "Saved Messages".
-2. **Open the emergency refund page.** It works separately from AmberShell: on a different host, reading the blockchain directly. The link is in the same "Emergency exit" section. You can save the page as a file.
+2. **Open the emergency refund page: [emergency.ambershell.org](https://emergency.ambershell.org/).** It works separately from AmberShell: on a different host, reading the blockchain directly. A link with the safe address already filled in is in the same "Emergency exit" section. You can save the page as a file (the browser's "Save as") and open it from your computer even if the site stops loading; an internet connection is still needed to reach the blockchain.
 3. **Paste the safe address.** The page shows the deal state, the amount, how much USDT is in the safe, the refund wallet and the emergency deadline with a countdown.
 4. **Wait for the emergency deadline.** Nobody can refund earlier - this protects the executor.
 5. **Press "Return the money to the customer".** A minute later the money arrives at the customer's wallet. Pressing again changes nothing.
